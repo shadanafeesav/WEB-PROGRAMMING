@@ -28,7 +28,7 @@
 </table>
 
 <form method="post" action="">
-Nmae:<input name="name">
+Name:<input name="name">
 Percentage:<input name="percentage">
 <button type="submit">Send</button>
 </form>
